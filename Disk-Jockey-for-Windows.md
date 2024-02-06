@@ -1,7 +1,5 @@
 ## Disk Jockey for Windows
 
-[Looking for the macOS version?](/)
-
 {{< img src="dj-win-1" alt="A screenshot of Disk Jockey in simple mode" >}}
 
 Disk Jockey lets you create disk images that work in devices like [BlueSCSI](https://github.com/erichelgeson/BlueSCSI), [Floppy Emu](https://www.bigmessowires.com/floppy-emu/) and [PiSCSI / RaSCSI](https://github.com/akuker/RASCSI/wiki), as well as in emulators like [Basilisk II](https://basilisk.cebix.net) and [Mini vMac](https://www.gryphel.com/c/minivmac/).
