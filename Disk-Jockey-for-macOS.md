@@ -1,0 +1,110 @@
+## Disk Jockey for macOS
+
+[Looking for the Windows version?](/windows/)
+
+{{< img src="dj-simple" alt="A screenshot of Disk Jockey in simple mode" >}}
+
+### Image Creator
+Disk Jockey can create images in the following formats:  
+
+{{< icon src="happy-macos" >}}
+Macintosh:
+- Device images for use with [BlueSCSI](https://github.com/erichelgeson/BlueSCSI) and [PiSCSI / RaSCSI](https://github.com/akuker/RASCSI/wiki). It can even partition them for you!
+- Volume images for [Floppy Emu](https://www.bigmessowires.com/floppy-emu/) and emulators like [Basilisk II](https://basilisk.cebix.net) and [Mini vMac](https://www.gryphel.com/c/minivmac/).
+
+{{< icon src="apple2" >}}
+Apple II:
+- Image sets for [SP2SD](https://ameblo.jp/keroxiee1016/entry-12819341808.html)
+- ProDOS floppy images and hard drives
+- DOS 3.3 floppy images
+
+{{< icon src="amiga" >}}
+Amiga:
+- ADF floppy images
+- HDF disk images (WinUAE)
+
+{{< icon src="akai-logo" >}}
+Akai Samplers:
+- Disk images to use in samplers
+
+And also completely blank images full of zeroes (a bit like the dd command would do in Unix, but faster).
+
+### Disk-O-Matic (the image analyzer)
+
+Disk Jockey also analyzes images that either contain a single volume, or entire devices. It can show the contents, and very often extract files from, the following:
+
+{{< icon src="happy-macos" >}}
+Macintosh:
+- HFS volumes and partitions
+- MFS volumes and partitions  
+- Images in Disk Copy 4.2 format
+- Many ISO and Toast images
+
+{{< icon src="apple2" >}}
+Apple II:
+- ProDOS volumes and partitions
+- DOS 3.3 volumes
+- Images in 2IMG format
+
+{{< icon src="amiga" >}}
+Amiga:
+- ADF floppy images
+- HDF disk images (WinUAE)
+- Partitions inside hardfiles (like those created by HDInstTools in the Workbench)
+
+And it can perform a few neat tricks like converting an existing image that works on Basilisk II into an image that works on BlueSCSI or PiSCSI / RaSCSI, or replacing your Lido SCSI driver by a classic driver that will improve performance in modern solutions.
+
+All versions of Disk Jockey are free 🎉, but you can always buy me a coffee if you want:
+{{< ko-fi >}}
+
+If you like it, say hi on [Twitter](https://twitter.com/OneGeekArmy), on [Mastodon](https://mastodon.social/@onegeekarmy) or send an e-mail to dj at onegeekarmy.eu (in one word). I'm OneGeekArmy#1358 on Discord.
+
+### Download
+
+{{< icon src="macos" >}}
+#### macOS 10.13 to macOS 14
+
+**{{< download src="Disk-Jockey.app.zip" text="Disk Jockey">}}** (includes [Disk Jockey Jr](/help/djjr))
+
+Disk Jockey 2.5 runs on the following macOS versions:
+- 10.13 High Sierra
+- 10.14 Mojave
+- 10.15 Catalina
+- 11 Big Sur
+- 12 Monterey
+- 13 Ventura
+- 14 Sonoma
+
+It runs natively on Intel and Apple Silicon machines. It supports Dark Mode 🤘. It has been [notarized](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) by Apple so you know it won't mess anything up.
+
+Note that you will need to move it outside of your `Downloads` directory (`/Applications/` or `~/Applications/` would be good places).  
+
+Check out the [Release Notes](/files/diskjockey/Disk-Jockey.app.html) and the [Help pages](/help/help).
+
+#### Older Versions
+**{{< download-older src="Disk-Jockey-v2.5.zip" text="Disk Jockey 2.5">}}** (includes [Disk Jockey Jr](/help/djjr))  
+**{{< download-older src="Disk-Jockey-v2.1.zip" text="Disk Jockey 2.1">}}** (includes [Disk Jockey Jr](/help/djjr))  
+**{{< download-older src="Disk-Jockey-v1.zip" text="Disk Jockey, the original version">}}**
+
+{{< icon src="macosx" >}}
+#### Mac OS X 10.4 or higher
+
+**[Disk Jockey 1999](/help/dj1999.html)**: for PowerPC and Intel Macs
+
+{{< icon src="terminal" >}}
+#### macOS Command Line (10.11 and up)
+
+**[Disk Jockey Jr](/help/djjr)**: if you prefer to use the command line or wish to automate your disk image creation
+
+--- 
+
+### Help
+
+[Here is some documentation](/help/help). As you'll notice, Disk Jockey has grown a lot since [#Marchintosh 2022](https://twitter.com/search?q=%23MARCHintosh2022&src=hashtag_click), and so has its bag of tricks. 
+
+### Pre-made images
+
+If you want to get started quickly with disk images on BlueSCSI before building your own with Disk Jockey, links to pre-made images are available on the [BlueSCSI documentation page](https://bluescsi.com/docs/BlueSCSI-Images).
+
+### A bug to report? An enhancement to suggest?
+Disk Jockey has a [dedicated page on GitHub](https://github.com/OneGeekArmy/Disk-Jockey-Community/issues) where you can report bugs or suggest new features.
