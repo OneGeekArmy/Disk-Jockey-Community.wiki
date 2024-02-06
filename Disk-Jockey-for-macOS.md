@@ -1,7 +1,5 @@
 ## Disk Jockey for macOS
 
-[Looking for the Windows version?](/windows/)
-
 {{< img src="dj-simple" alt="A screenshot of Disk Jockey in simple mode" >}}
 
 ### Image Creator
