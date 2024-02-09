@@ -60,7 +60,8 @@ Amiga:
 And it can perform a few neat tricks like converting an existing image that works on Basilisk II into an image that works on BlueSCSI or PiSCSI / RaSCSI, or replacing your Lido SCSI driver by a classic driver that will improve performance in modern solutions.
 
 All versions of Disk Jockey are free 🎉, but you can always buy me a coffee if you want:
-{{< ko-fi >}}
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y8Y8G7OKO)
 
 If you like it, say hi on [Twitter](https://twitter.com/OneGeekArmy), on [Mastodon](https://mastodon.social/@onegeekarmy) or send an e-mail to dj at onegeekarmy.eu (in one word). I'm OneGeekArmy#1358 on Discord.
 
