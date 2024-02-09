@@ -1,50 +1,57 @@
-## Disk Jockey for macOS
+# Disk Jockey for macOS
 
 <img width="832" alt="A screenshot of Disk Jockey in simple mode" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/66e4fc2d-86ad-4919-922d-094ccfe4ab5c">
 
-### Image Creator
+## Image Creator
 Disk Jockey can create images in the following formats:  
 
-{{< icon src="happy-macos" >}}
+<img width="40" alt="happy-macos" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/d7d0a5d3-2bf1-4427-b117-e42618e9736c">
+
 Macintosh:
 - Device images for use with [BlueSCSI](https://github.com/erichelgeson/BlueSCSI) and [PiSCSI / RaSCSI](https://github.com/akuker/RASCSI/wiki). It can even partition them for you!
 - Volume images for [Floppy Emu](https://www.bigmessowires.com/floppy-emu/) and emulators like [Basilisk II](https://basilisk.cebix.net) and [Mini vMac](https://www.gryphel.com/c/minivmac/).
 
-{{< icon src="apple2" >}}
+<img width="40" alt="apple2" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/4b71f723-1248-4e9f-acc7-4f93955c2dc8">
+
 Apple II:
 - Image sets for [SP2SD](https://ameblo.jp/keroxiee1016/entry-12819341808.html)
 - ProDOS floppy images and hard drives
 - DOS 3.3 floppy images
 
-{{< icon src="amiga" >}}
+<img width="40" alt="amiga" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/0bd19ccb-4014-46d9-9dc5-45786b045317">
+
 Amiga:
 - ADF floppy images
 - HDF disk images (WinUAE)
 
-{{< icon src="akai-logo" >}}
+<img width="40" alt="akai-logo" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/03df13f6-b1ca-412b-9601-39e201bfbe90">
+
 Akai Samplers:
 - Disk images to use in samplers
 
 And also completely blank images full of zeroes (a bit like the dd command would do in Unix, but faster).
 
-### Disk-O-Matic (the image analyzer)
+## Disk-O-Matic (the image analyzer)
 
 Disk Jockey also analyzes images that either contain a single volume, or entire devices. It can show the contents, and very often extract files from, the following:
 
-{{< icon src="happy-macos" >}}
+<img width="40" alt="happy-macos" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/d7d0a5d3-2bf1-4427-b117-e42618e9736c">
+
 Macintosh:
 - HFS volumes and partitions
 - MFS volumes and partitions  
 - Images in Disk Copy 4.2 format
 - Many ISO and Toast images
 
-{{< icon src="apple2" >}}
+<img width="40" alt="apple2" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/4b71f723-1248-4e9f-acc7-4f93955c2dc8">
+
 Apple II:
 - ProDOS volumes and partitions
 - DOS 3.3 volumes
 - Images in 2IMG format
 
-{{< icon src="amiga" >}}
+<img width="40" alt="amiga" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/0bd19ccb-4014-46d9-9dc5-45786b045317">
+
 Amiga:
 - ADF floppy images
 - HDF disk images (WinUAE)
@@ -57,10 +64,10 @@ All versions of Disk Jockey are free 🎉, but you can always buy me a coffee if
 
 If you like it, say hi on [Twitter](https://twitter.com/OneGeekArmy), on [Mastodon](https://mastodon.social/@onegeekarmy) or send an e-mail to dj at onegeekarmy.eu (in one word). I'm OneGeekArmy#1358 on Discord.
 
-### Download
+## Download
 
 {{< icon src="macos" >}}
-#### macOS 10.13 to macOS 14
+### macOS 10.13 to macOS 14
 
 **{{< download src="Disk-Jockey.app.zip" text="Disk Jockey">}}** (includes [Disk Jockey Jr](/help/djjr))
 
@@ -79,30 +86,30 @@ Note that you will need to move it outside of your `Downloads` directory (`/Appl
 
 Check out the [Release Notes](/files/diskjockey/Disk-Jockey.app.html) and the [Help pages](/help/help).
 
-#### Older Versions
+### Older Versions
 **{{< download-older src="Disk-Jockey-v2.5.zip" text="Disk Jockey 2.5">}}** (includes [Disk Jockey Jr](/help/djjr))  
 **{{< download-older src="Disk-Jockey-v2.1.zip" text="Disk Jockey 2.1">}}** (includes [Disk Jockey Jr](/help/djjr))  
 **{{< download-older src="Disk-Jockey-v1.zip" text="Disk Jockey, the original version">}}**
 
 {{< icon src="macosx" >}}
-#### Mac OS X 10.4 or higher
+### Mac OS X 10.4 or higher
 
 **[Disk Jockey 1999](/help/dj1999.html)**: for PowerPC and Intel Macs
 
 {{< icon src="terminal" >}}
-#### macOS Command Line (10.11 and up)
+### macOS Command Line (10.11 and up)
 
 **[Disk Jockey Jr](/help/djjr)**: if you prefer to use the command line or wish to automate your disk image creation
 
 --- 
 
-### Help
+## Help
 
 [Here is some documentation](/help/help). As you'll notice, Disk Jockey has grown a lot since [#Marchintosh 2022](https://twitter.com/search?q=%23MARCHintosh2022&src=hashtag_click), and so has its bag of tricks. 
 
-### Pre-made images
+## Pre-made images
 
 If you want to get started quickly with disk images on BlueSCSI before building your own with Disk Jockey, links to pre-made images are available on the [BlueSCSI documentation page](https://bluescsi.com/docs/BlueSCSI-Images).
 
-### A bug to report? An enhancement to suggest?
+## A bug to report? An enhancement to suggest?
 Disk Jockey has a [dedicated page on GitHub](https://github.com/OneGeekArmy/Disk-Jockey-Community/issues) where you can report bugs or suggest new features.
