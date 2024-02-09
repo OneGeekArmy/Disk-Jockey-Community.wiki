@@ -1,6 +1,6 @@
 ## Disk Jockey for macOS
 
-{{< img src="dj-simple" alt="A screenshot of Disk Jockey in simple mode" >}}
+<img width="832" alt="A screenshot of Disk Jockey in simple mode" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/66e4fc2d-86ad-4919-922d-094ccfe4ab5c">
 
 ### Image Creator
 Disk Jockey can create images in the following formats:  
