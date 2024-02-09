@@ -67,7 +67,8 @@ If you like it, say hi on [Twitter](https://twitter.com/OneGeekArmy), on [Mastod
 
 ## Download
 
-{{< icon src="macos" >}}
+<img width="40" alt="macos" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/495f7ea6-7cc3-4283-a492-6699e7f2566f">
+
 ### macOS 10.13 to macOS 14
 
 **{{< download src="Disk-Jockey.app.zip" text="Disk Jockey">}}** (includes [Disk Jockey Jr](/help/djjr))
@@ -92,12 +93,14 @@ Check out the [Release Notes](/files/diskjockey/Disk-Jockey.app.html) and the [H
 **{{< download-older src="Disk-Jockey-v2.1.zip" text="Disk Jockey 2.1">}}** (includes [Disk Jockey Jr](/help/djjr))  
 **{{< download-older src="Disk-Jockey-v1.zip" text="Disk Jockey, the original version">}}**
 
-{{< icon src="macosx" >}}
+<img width="40" alt="macosx" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/5bedc5cc-3228-4ec9-88bc-9704db5b8b04">
+
 ### Mac OS X 10.4 or higher
 
 **[Disk Jockey 1999](/help/dj1999.html)**: for PowerPC and Intel Macs
 
-{{< icon src="terminal" >}}
+<img width="40" alt="terminal" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/2ce1bbf7-5571-4925-8d62-316a9c07ea93">
+
 ### macOS Command Line (10.11 and up)
 
 **[Disk Jockey Jr](/help/djjr)**: if you prefer to use the command line or wish to automate your disk image creation
