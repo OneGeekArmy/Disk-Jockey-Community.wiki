@@ -71,7 +71,7 @@ If you like it, say hi on [Twitter](https://twitter.com/OneGeekArmy), on [Mastod
 
 ### macOS 10.13 to macOS 14
 
-**{{< download src="Disk-Jockey.app.zip" text="Disk Jockey">}}** (includes [Disk Jockey Jr](/help/djjr))
+**[Disk Jockey](https://diskjockey.onegeekarmy.eu/files/diskjockey/Disk-Jockey.app.zip)** (includes [Disk Jockey Jr](/help/djjr))
 
 Disk Jockey 2.5 runs on the following macOS versions:
 - 10.13 High Sierra
@@ -86,18 +86,19 @@ It runs natively on Intel and Apple Silicon machines. It supports Dark Mode 🤘
 
 Note that you will need to move it outside of your `Downloads` directory (`/Applications/` or `~/Applications/` would be good places).  
 
-Check out the [Release Notes](/files/diskjockey/Disk-Jockey.app.html) and the [Help pages](/help/help).
+Check out the [Release Notes](https://diskjockey.onegeekarmy.eu/files/diskjockey/Disk-Jockey.app.html) and the [Help pages](/help/help).
 
 ### Older Versions
-**{{< download-older src="Disk-Jockey-v2.5.zip" text="Disk Jockey 2.5">}}** (includes [Disk Jockey Jr](/help/djjr))  
-**{{< download-older src="Disk-Jockey-v2.1.zip" text="Disk Jockey 2.1">}}** (includes [Disk Jockey Jr](/help/djjr))  
-**{{< download-older src="Disk-Jockey-v1.zip" text="Disk Jockey, the original version">}}**
+
+**[Disk Jockey 2.5](https://diskjockey.onegeekarmy.eu/files/older/Disk-Jockey-v2.5.zip)** (includes [Disk Jockey Jr](/help/djjr))  
+**[Disk Jockey 2.1](https://diskjockey.onegeekarmy.eu/files/older/Disk-Jockey-v2.1.zip)** (includes [Disk Jockey Jr](/help/djjr))  
+**[Disk Jockey, the original version](https://diskjockey.onegeekarmy.eu/files/older/Disk-Jockey-v1.zip)**
 
 <img width="40" alt="macosx" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/5bedc5cc-3228-4ec9-88bc-9704db5b8b04">
 
 ### Mac OS X 10.4 or higher
 
-**[Disk Jockey 1999](/help/dj1999.html)**: for PowerPC and Intel Macs
+**[Disk Jockey 1999](https://diskjockey.onegeekarmy.eu/help/dj1999.html)**: for PowerPC and Intel Macs
 
 <img width="40" alt="terminal" src="https://github.com/OneGeekArmy/Disk-Jockey-Community/assets/95427415/2ce1bbf7-5571-4925-8d62-316a9c07ea93">
 
